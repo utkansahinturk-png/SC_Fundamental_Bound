@@ -1,0 +1,46 @@
+# --- Lean 4 / Lake derleme dosyalari (her makinede yerel olusur) ---
+.lake/
+build/
+*.olean
+*.ilean
+*.trace
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# --- Agir DFT / JDFTx / QE / VASP / MD ham ciktilari ---
+*.wfns
+*.d_*
+*.n
+*.eigStats
+*.fillings
+*.state
+*.wfc*
+*.save/
+WAVECAR
+CHGCAR
+CHG
+AECCAR*
+PROCAR
+OUTCAR
+vasprun.xml
+*.traj
+*.xyz
+*.dcd
+*.lammpstrj
+*.h5
+*.hdf5
+*.npy
+*.npz
+slurm-*.out
+slurm-*.err
+
+# --- Agir gorseller ve sistem dosyalari ---
+*.tif
+*.tiff
+.DS_Store
+Thumbs.db
